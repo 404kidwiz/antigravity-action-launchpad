@@ -1,14 +1,23 @@
-# Antigravity Action Launchpad (`antigravity-action-launchpad`)
+<a name="antigravity-action-launchpad-antigravity-action-launchpad"></a>![Antigravity Action Launchpad — A terminal key lifts off from a three-key console.](assets/launchpad-cover.png)
+
+**Antigravity Action Launchpad puts your next steps in the chat. Inspect what each action will do, choose its inputs and decide whether to run it.**
+
+[Install](#quick-install) · [Features](#features) · [Keyboard shortcuts](#keyboard-shortcuts) · [Tool schema](#tool-schema-deck_actions)
+
+<details>
+<summary><strong>Try comparing two actions</strong></summary>
+
+In a chat with the plugin enabled, ask the agent to use `deck_actions` to offer two choices for a code change. Ask for a summary of the diff or a list of affected tests. Leave both actions pending.
+
+Move between the choices with the arrow keys. The **Why** and **What** fields update as you move. In a text-only client, compare the numbered options instead.
+
+</details>
+
+This MCP App for Google Antigravity runs on macOS, Linux and Windows with **Node.js 20+**. The prebuilt `dist/` bundles need no runtime `node_modules`.
+
+The **Antigravity App (v2.34.0+)** and clients advertising `io.modelcontextprotocol/ui` render interactive cards. Antigravity IDE, the Antigravity CLI (`agy`) and other text-only clients receive a numbered list with the reason, effect and parameters for each option.
 
 [![404kidwiz/antigravity-action-launchpad MCP server](https://glama.ai/mcp/servers/404kidwiz/antigravity-action-launchpad/badges/score.svg)](https://glama.ai/mcp/servers/404kidwiz/antigravity-action-launchpad)
-
-![Antigravity Action Launchpad — Inline pills, ChoicePicker & approval gates for MCP](assets/hero.png)
-
-A lightweight, zero-framework **MCP App** plugin for Google Antigravity that renders native inline chat **Action Launchpad** cards (`deck_actions`) — ultra-compact 1-line follow-up pills, a zero-jump hover **Why / What** Decision Inspector, A2UI-inspired **ChoicePicker** chips, inline short text inputs, selectable checkboxes, and 2-step **Propose-Then-Apply** approval gates.
-
-Works cross-platform (**macOS, Linux, and Windows**) with **Node.js 20+** and ships with self-contained prebuilt `dist/` bundles (zero runtime `node_modules` required for end users).
-
-> **Surface Compatibility:** Interactive inline `ui://` cards render in the **Antigravity App (`v2.34.0+`)** (and any MCP client advertising `io.modelcontextprotocol/ui`). In **Antigravity IDE** (standalone), **Antigravity CLI (`agy`)**, and other non-UI MCP clients, the plugin auto-discovers and runs normally — `deck_actions` detects the missing UI capability and automatically returns a clean numbered plain-text list with each option's `Why` / `What` rationale and parameter summary.
 
 ![Action Launchpad — Warm Light & Dark 1-Line Suggestion Pills](assets/preview-pills.png)
 
